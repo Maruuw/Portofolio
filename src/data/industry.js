@@ -23,21 +23,21 @@ export const industries = [
           id: 'Desainer UI/UX'
         },
         company: 'PT AXA Mandiri Financial Services',
-        period: 'Sep 2025 — Aug 2026',
+        period: 'Sep 2025 — Sep 2026',
         description: {
-          en: 'Designed human capital applications and companion backend administration interfaces for internal company use.',
-          id: 'Mendesain aplikasi human capital dan antarmuka administrasi backend pendukung untuk kebutuhan internal perusahaan.'
+          en: 'Led UI/UX design for internal Human Capital mobile app (10+ HRIS modules, 100+ screens) and companion CMS.',
+          id: 'Memimpin desain UI/UX aplikasi seluler internal Human Capital (10+ modul HRIS, 100+ layar) dan CMS pendukung.'
         },
         highlights: {
           en: [
-            'Led UI/UX design of project internal mobile app for Human Capital (attendance, meeting room booking, leave submission).',
-            'Designed a companion Content Management System (CMS) enabling Human Capital admins to manage employee data.',
-            'Owned full design lifecycle: from user interviews and flows to wireframing, high-fidelity UI, and prototyping.'
+            'Delivered 10+ HRIS modules and 100+ mobile UI screens covering attendance, meeting booking, leave submission, and learning hour tracking.',
+            'Designed a companion Content Management System (CMS) enabling Human Capital admins to manage employee data centrally.',
+            'Reviewed developer implementation against design specs and revamped multi-step flows into 1–2 step interactions.'
           ],
           id: [
-            'Memimpin desain UI/UX aplikasi seluler internal untuk Human Capital (kehadiran, pemesanan ruang rapat, pengajuan cuti).',
-            'Mendesain CMS pendukung yang memungkinkan admin Human Capital mengelola data karyawan secara efisien.',
-            'Memiliki siklus hidup desain penuh: mulai dari wawancara pengguna dan alur hingga wireframe, UI high-fidelity, dan prototipe.'
+            'Menghasilkan 10+ modul HRIS dan 100+ layar UI seluler mencakup kehadiran, pemesanan ruang rapat, pengajuan cuti, dan pelacakan jam belajar.',
+            'Merancang CMS pendukung yang memungkinkan admin Human Capital mengelola data karyawan secara terpusat.',
+            'Meninjau implementasi developer terhadap spesifikasi desain dan menyederhanakan alur multi-langkah menjadi interaksi 1–2 langkah.'
           ]
         }
       }
@@ -82,25 +82,25 @@ export const industries = [
       {
         id: 'exp-e1',
         role: {
-          en: 'Full-Stack Developer Intern',
-          id: 'Magang Full-Stack Developer'
+          en: 'Full-Stack Developer',
+          id: 'Full-Stack Developer'
         },
         company: 'PT United Tractors Tbk',
-        period: 'Jul 2023 — Jan 2024',
+        period: 'Feb 2025 — Jun 2025',
         description: {
-          en: 'Designed and developed web monitoring dashboards for security department operations and personnel.',
-          id: 'Merancang dan mengembangkan dasbor pemantauan web untuk operasi dan personel departemen keamanan.'
+          en: 'Built an end-to-end security monitoring platform solo with React.js, Laravel REST API, SQL, and Docker.',
+          id: 'Membangun platform pemantauan keamanan end-to-end secara mandiri dengan React.js, Laravel REST API, SQL, dan Docker.'
         },
         highlights: {
           en: [
-            'Designed and developed end-to-end security monitoring dashboard, translating Figma prototypes into React.js.',
-            'Authored Product Requirement Documents (PRDs), mapped user flows, and created wireframes.',
-            'Engineered centralized reporting system and integrated panic button capabilities.'
+            'Built React.js frontend from Figma prototypes, Laravel REST API, and SQL database across 5 core modules and 15+ screens.',
+            'Digitized reporting with automated Excel import/export populating live dashboards for cross-branch visibility.',
+            'Owned full SDLC solo from PRD authoring and API-level testing to Docker containerization and deployment.'
           ],
           id: [
-            'Merancang dan mengembangkan dasbor pemantauan keamanan akhir-ke-akhir, menerjemahkan prototipe Figma ke React.js.',
-            'Menyusun Dokumen Kebutuhan Produk (PRD), memetakan alur pengguna, dan membuat wireframe.',
-            'Merekayasa sistem pelaporan terpusat dan mengintegrasikan kemampuan tombol panik.'
+            'Membangun frontend React.js dari prototipe Figma, Laravel REST API, dan database SQL di 5 modul inti dan 15+ layar.',
+            'Mendigitalisasi pelaporan dengan impor/ekspor Excel otomatis ke dasbor langsung untuk visibilitas lintas cabang.',
+            'Mengelola penuh SDLC secara mandiri dari penyusunan PRD dan pengujian API hingga kontainerisasi dan deployment Docker.'
           ]
         }
       }
@@ -113,7 +113,7 @@ export const industries = [
           en: 'Web platform for tracking department security logs, personnel dispatching, and active panic signals.',
           id: 'Platform web untuk melacak log keamanan departemen, pengiriman personel, dan sinyal panik aktif.'
         },
-        badges: ['React.js', 'Figma', 'JavaScript', 'CSS Grid'],
+        badges: ['React.js', 'Laravel REST API', 'SQL', 'Docker'],
         metricLabel: {
           en: 'Development Speed',
           id: 'Kecepatan Pengembangan'

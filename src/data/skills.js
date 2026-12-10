@@ -1,25 +1,25 @@
 export const skills = [
-  // Design Tools
+  // UI/UX & Product Design
   { id: 1, name: 'Figma', icon: '🎨', level: 95, category: 'design', color: '#F24E1E' },
-  { id: 2, name: 'Adobe XD', icon: '🖼️', level: 85, category: 'design', color: '#FF61F6' },
-  { id: 3, name: 'Adobe Photoshop', icon: '🖌️', level: 80, category: 'design', color: '#31A8FF' },
-  { id: 4, name: 'Adobe Illustrator', icon: '✏️', level: 75, category: 'design', color: '#FF9A00' },
-  { id: 5, name: 'Framer', icon: '⚡', level: 70, category: 'design', color: '#0055FF' },
+  { id: 2, name: 'User Research & Interviews', icon: '🔍', level: 90, category: 'design', color: '#2563EB' },
+  { id: 3, name: 'Wireframing & Prototyping', icon: '📐', level: 92, category: 'design', color: '#059669' },
+  { id: 4, name: 'Design Systems & Tokens', icon: '🧩', level: 88, category: 'design', color: '#7C3AED' },
+  { id: 5, name: 'PRD & Flow Mapping', icon: '📝', level: 85, category: 'design', color: '#D97706' },
+  { id: 6, name: 'Adobe Photoshop', icon: '🖌️', level: 85, category: 'design', color: '#0284C7' },
+  { id: 7, name: 'Adobe Illustrator', icon: '✏️', level: 80, category: 'design', color: '#EA580C' },
 
-  // Frontend
-  { id: 6, name: 'HTML5', icon: '🌐', level: 95, category: 'frontend', color: '#E34F26' },
-  { id: 7, name: 'CSS3', icon: '🎨', level: 90, category: 'frontend', color: '#1572B6' },
-  { id: 8, name: 'JavaScript', icon: '⚡', level: 88, category: 'frontend', color: '#F7DF1E' },
-  { id: 9, name: 'React.js', icon: '⚛️', level: 85, category: 'frontend', color: '#61DAFB' },
-  { id: 10, name: 'TypeScript', icon: '📘', level: 75, category: 'frontend', color: '#3178C6' },
-  { id: 11, name: 'Next.js', icon: '▲', level: 70, category: 'frontend', color: '#000000' },
-  { id: 12, name: 'Tailwind CSS', icon: '💨', level: 88, category: 'frontend', color: '#06B6D4' },
-  { id: 13, name: 'GSAP', icon: '✨', level: 65, category: 'frontend', color: '#88CE02' },
+  // Frontend Engineering
+  { id: 8, name: 'React.js', icon: '⚛️', level: 90, category: 'frontend', color: '#0284C7' },
+  { id: 9, name: 'JavaScript (ES6+)', icon: '⚡', level: 88, category: 'frontend', color: '#CA8A04' },
+  { id: 10, name: 'HTML5 & CSS3', icon: '🌐', level: 95, category: 'frontend', color: '#EA580C' },
+  { id: 11, name: 'Tailwind CSS & Bootstrap', icon: '💨', level: 92, category: 'frontend', color: '#0D9488' },
+  { id: 12, name: 'Laravel & PHP', icon: '🔴', level: 78, category: 'frontend', color: '#DC2626' },
+  { id: 13, name: 'REST APIs & Async JS', icon: '🔌', level: 82, category: 'frontend', color: '#059669' },
 
-  // Tools
-  { id: 14, name: 'Git & GitHub', icon: '🐙', level: 85, category: 'tools', color: '#F05032' },
-  { id: 15, name: 'VS Code', icon: '💻', level: 95, category: 'tools', color: '#007ACC' },
-  { id: 16, name: 'Notion', icon: '📝', level: 90, category: 'tools', color: '#000000' },
-  { id: 17, name: 'Jira', icon: '📋', level: 75, category: 'tools', color: '#0052CC' },
-  { id: 18, name: 'Postman', icon: '📮', level: 70, category: 'tools', color: '#FF6C37' },
+  // Tools & Infrastructure
+  { id: 14, name: 'Git & GitHub', icon: '🐙', level: 88, category: 'tools', color: '#DC2626' },
+  { id: 15, name: 'VS Code', icon: '💻', level: 95, category: 'tools', color: '#0284C7' },
+  { id: 16, name: 'Python & Data Analysis', icon: '🐍', level: 80, category: 'tools', color: '#2563EB' },
+  { id: 17, name: 'Domain & Hosting Setup', icon: '🌐', level: 85, category: 'tools', color: '#D97706' },
+  { id: 18, name: 'Premiere Pro & Video Editing', icon: '🎬', level: 82, category: 'tools', color: '#7C3AED' },
 ];

@@ -9,62 +9,94 @@ export const experiences = [
     },
     period: {
       start: 'Sep 2025',
-      end: 'Aug 2026', // Contract completed
+      end: 'Sep 2026',
     },
-    location: 'Kuningan City, East Jakarta',
+    location: 'Kuningan City, South Jakarta',
     type: {
       en: 'Contract',
       id: 'Kontrak',
     },
     description: {
       en: [
-        'Led end-to-end UI/UX design of project internal mobile app for Human Capital (attendance, meeting booking, leave submission, and learning hour tracking) used by AXA Mandiri employees.',
+        'Led end-to-end UI/UX design for an internal Human Capital mobile app covering attendance, meeting booking, leave submission, and learning hour tracking, delivering 10+ HRIS modules and 100+ mobile UI screens used across AXA Mandiri\'s employee base.',
         'Designed a companion Content Management System (CMS) enabling Human Capital administrators to monitor, manage, and process employee data efficiently from a centralized dashboard.',
-        'Owned the full design lifecycle from requirements gathering and user interviews to wireframing, end-to-end user flow, high-fidelity UI, and interactive prototyping.'
+        'Owned the full design lifecycle from requirements gathering and user interviews to wireframing, high-fidelity UI, and prototyping, proactively reviewing developer implementation against design specs and revamping multi-step flows into 1–2 step interactions to improve usability.'
       ],
       id: [
-        'Memimpin desain UI/UX end-to-end aplikasi seluler internal untuk Human Capital (kehadiran, pemesanan ruang rapat, pengajuan cuti, dan pelacakan jam belajar) yang digunakan oleh karyawan AXA Mandiri.',
-        'Mendesain Content Management System (CMS) pendukung yang memungkinkan administrator Human Capital memantau, mengelola, dan memproses data karyawan secara efisien dari dasbor terpusat.',
-        'Memiliki siklus hidup desain penuh mulai dari pengumpulan kebutuhan dan wawancara pengguna hingga pembuatan wireframe, alur pengguna end-to-end, UI high-fidelity, dan prototipe interaktif.'
+        'Memimpin desain UI/UX end-to-end untuk aplikasi seluler internal Human Capital yang mencakup kehadiran, pemesanan ruang rapat, pengajuan cuti, dan pelacakan jam belajar, menghasilkan 10+ modul HRIS dan 100+ layar UI seluler yang digunakan di seluruh karyawan AXA Mandiri.',
+        'Merancang Content Management System (CMS) pendukung yang memungkinkan administrator Human Capital memantau, mengelola, dan memproses data karyawan secara efisien dari dasbor terpusat.',
+        'Memegang penuh siklus desain mulai dari pengumpulan kebutuhan dan wawancara pengguna hingga wireframing, UI high-fidelity, dan prototyping, secara proaktif meninjau implementasi developer terhadap spesifikasi desain serta menyederhanakan alur multi-langkah menjadi interaksi 1–2 langkah untuk meningkatkan usabilitas.'
       ],
     },
-    skills: ['Figma', 'Prototyping', 'User Flows', 'Wireframing', 'UI/UX Design', 'CMS Dashboard'],
-    color: '#6C63FF',
+    skills: ['Figma', 'UI/UX Design', 'Prototyping', 'User Flows', 'Wireframing', 'CMS Dashboard', 'Test Cases'],
+    color: '#2563EB',
   },
   {
     id: 2,
     company: 'PT United Tractors Tbk',
     logo: '🚜',
     role: {
-      en: 'Full-Stack Developer Internship',
-      id: 'Magang Full-Stack Developer',
+      en: 'Full-Stack Developer',
+      id: 'Full-Stack Developer',
     },
     period: {
-      start: 'Jul 2023',
-      end: 'Jan 2024',
+      start: 'Feb 2025',
+      end: 'Jun 2025',
     },
-    location: 'Cakung, South Jakarta',
+    location: 'Cakung, East Jakarta',
     type: {
       en: 'Internship',
       id: 'Magang',
     },
     description: {
       en: [
-        'Designed and developed an end-to-end web-based security monitoring dashboard from scratch, translating interactive Figma prototypes into clean, responsive code using React.js.',
-        'Managed the complete product development lifecycle by gathering user requirements, authoring Product Requirement Documents (PRDs), mapping user flows, and creating wireframes to optimize dashboard usability.',
-        'Engineered a centralized monitoring and reporting system for security department personnel, improving operational tracking and integrating panic button capabilities.'
+        'Built an end-to-end security monitoring platform as the sole developer: React.js frontend implemented from my own Figma prototypes, Laravel REST API, and SQL database, replacing manual spreadsheet reporting across 5 core modules and 15+ screens.',
+        'Digitized the reporting workflow by building Excel import/export functionality that automatically populates live dashboards, enabling real-time monitoring and cross-branch visibility for security operations across multiple locations.',
+        'Owned the full SDLC solo, from requirements gathering and PRD authoring to manual and API-level testing, then containerized with Docker and deployed as the department\'s internal tool.'
       ],
       id: [
-        'Merancang dan mengembangkan dasbor pemantauan keamanan berbasis web end-to-end dari awal, menerjemahkan prototipe Figma interaktif menjadi kode yang bersih dan responsif menggunakan React.js.',
-        'Mengelola siklus hidup pengembangan produk yang lengkap dengan mengumpulkan kebutuhan pengguna, menyusun Dokumen Kebutuhan Produk (PRD), memetakan alur pengguna, dan membuat wireframe untuk mengoptimalkan kegunaan dasbor.',
-        'Merekayasa sistem pemantauan dan pelaporan terpusat untuk personel departemen keamanan, meningkatkan pelacakan operasional dan mengintegrasikan kemampuan tombol panik.'
+        'Membangun platform pemantauan keamanan end-to-end sebagai sole developer: frontend React.js yang diimplementasikan dari prototipe Figma sendiri, Laravel REST API, dan database SQL, menggantikan pelaporan spreadsheet manual di 5 modul inti dan 15+ layar.',
+        'Mendigitalisasi alur pelaporan dengan membangun fitur impor/ekspor Excel yang otomatis mengisi dasbor secara langsung, memungkinkan pemantauan real-time dan visibilitas lintas cabang untuk operasi keamanan di berbagai lokasi.',
+        'Mengelola seluruh SDLC secara mandiri, mulai dari pengumpulan kebutuhan dan penyusunan PRD hingga pengujian manual dan tingkat API, lalu dikontainerisasi dengan Docker dan dideploy sebagai alat internal departemen.'
       ],
     },
-    skills: ['React.js', 'Figma', 'JavaScript', 'CSS', 'Product Requirements (PRD)', 'Dashboard Dev'],
-    color: '#06B6D4',
+    skills: ['React.js', 'Laravel REST API', 'SQL', 'Docker', 'Figma', 'PRD Authoring', 'Test Cases', 'UI/UX Design'],
+    color: '#059669',
   },
   {
     id: 3,
+    company: 'Radio Mercu Buana',
+    logo: '🎙️',
+    role: {
+      en: 'Head of Media Content & IT Staff',
+      id: 'Kepala Konten Media & Staf IT',
+    },
+    period: {
+      start: 'Sep 2022',
+      end: 'Present',
+    },
+    location: 'Mercu Buana University',
+    type: {
+      en: 'Organization',
+      id: 'Organisasi',
+    },
+    description: {
+      en: [
+        'Maintained, managed, and developed technology for landmark radio including CMS websites, streaming servers, and domain/hosting configurations.',
+        'Responsible for broadcasting equipment operations (audio mixers, radio bosses) and stream schedule management.',
+        'Managed Media Content division performance and coordinated team staff for content production.'
+      ],
+      id: [
+        'Memelihara, mengelola, dan mengembangkan teknologi seperti Situs Web CMS, server streaming, dan konfigurasi domain/hosting.',
+        'Bertanggung jawab atas operasional peralatan penyiaran (mixer audio, radioboss) dan pengelolaan jadwal siaran.',
+        'Mengelola kinerja divisi Konten Media dan mengoordinasikan staf tim untuk produksi konten.'
+      ],
+    },
+    skills: ['CMS Websites', 'Streaming Server', 'Domain & Hosting', 'Audio Mixers', 'Team Leadership'],
+    color: '#D97706',
+  },
+  {
+    id: 4,
     company: 'PT Educa Sisfomedia Indonesia (GameLab)',
     logo: '🎮',
     role: {
@@ -93,6 +125,6 @@ export const experiences = [
       ],
     },
     skills: ['Photoshop', 'Illustrator', 'Premiere Pro', 'After Effects', 'Graphic Design', 'CorelDraw'],
-    color: '#F59E0B',
+    color: '#7C3AED',
   },
 ];

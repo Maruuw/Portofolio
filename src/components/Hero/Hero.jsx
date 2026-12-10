@@ -1,170 +1,120 @@
-import { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
 import { useLang } from '../../context/LanguageContext';
-import { en } from '../../locales/en';
-import { id } from '../../locales/id';
-import './Hero.css';
-
-const TYPING_ROLES = {
-  en: ['UI/UX Designer', 'Frontend Developer', 'Graphic Designer'],
-  id: ['UI/UX Designer', 'Frontend Developer', 'Desainer Grafis'],
-};
 
 const Hero = () => {
   const { lang } = useLang();
-  const t = lang === 'en' ? en : id;
-
-  const [displayedRole, setDisplayedRole] = useState('');
-  const [roleIndex, setRoleIndex] = useState(0);
-  const [charIndex, setCharIndex] = useState(0);
-  const [isDeleting, setIsDeleting] = useState(false);
-  const [showCursor, setShowCursor] = useState(true);
-
-  const roles = TYPING_ROLES[lang] || TYPING_ROLES.en;
-
-  // Typewriter effect
-  useEffect(() => {
-    const currentRole = roles[roleIndex];
-    const typingSpeed = isDeleting ? 60 : 100;
-    const pauseTime = isDeleting ? 0 : 2000;
-
-    let timeout;
-
-    if (!isDeleting && charIndex === currentRole.length) {
-      timeout = setTimeout(() => setIsDeleting(true), pauseTime);
-    } else if (isDeleting && charIndex === 0) {
-      setIsDeleting(false);
-      setRoleIndex((prev) => (prev + 1) % roles.length);
-    } else {
-      timeout = setTimeout(() => {
-        setCharIndex(prev => isDeleting ? prev - 1 : prev + 1);
-        setDisplayedRole(currentRole.substring(0, isDeleting ? charIndex - 1 : charIndex + 1));
-      }, typingSpeed);
-    }
-
-    return () => clearTimeout(timeout);
-  }, [charIndex, isDeleting, roleIndex, roles]);
-
-  // Cursor blink
-  useEffect(() => {
-    const interval = setInterval(() => setShowCursor(p => !p), 530);
-    return () => clearInterval(interval);
-  }, []);
-
-  const handleScroll = () => {
-    document.getElementById('industry')?.scrollIntoView({ behavior: 'smooth' });
-  };
 
   return (
-    <section id="home" className="hero">
-      {/* Ambient background blur blobs */}
-      <div className="hero-bg">
-        <div className="blob blob-1"></div>
-        <div className="blob blob-2"></div>
-        <div className="blob blob-3"></div>
-        <div className="hero-grid"></div>
+    <section
+      id="home"
+      className="relative min-h-screen w-full bg-[#141414] text-white overflow-hidden flex flex-col justify-end"
+    >
+      {/* Full-bleed Studio Portrait Background */}
+      <div className="absolute inset-0 z-0">
+        <img
+          src={`${import.meta.env.BASE_URL}images/damar_hd_1440x800.png`}
+          alt="Damar Pratama Ristadias Hariyanto"
+          className="w-full h-full object-cover object-top select-none pointer-events-none"
+        />
+        {/* Subtle studio vignette for crisp edge contrast */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-black/35 pointer-events-none" />
       </div>
 
-      <div className="container hero-container">
-        {/* Left Side: Mock Developer Terminal */}
-        <div className="hero-terminal-side">
-          <div className="terminal-window">
-            <div className="terminal-header">
-              <div className="terminal-dots">
-                <span className="dot dot-red"></span>
-                <span className="dot dot-yellow"></span>
-                <span className="dot dot-green"></span>
-              </div>
-              <span className="terminal-title">bash - guest@damarpratama: ~</span>
-            </div>
-            <div className="terminal-body">
-              <div className="terminal-line">
-                <span className="prompt">➜  ~</span> <span className="command">whoami</span>
-              </div>
-              <div className="terminal-output name-output">
-                {t.hero.name}
-              </div>
-              
-              <div className="terminal-line">
-                <span className="prompt">➜  ~</span> <span className="command">cat role.txt</span>
-              </div>
-              <div className="terminal-output role-output">
-                <span className="typing-role">
-                  {displayedRole}
-                  <span className={`terminal-cursor ${showCursor ? 'visible' : ''}`}>|</span>
-                </span>
-              </div>
-              
-              <div className="terminal-line">
-                <span className="prompt">➜  ~</span> <span className="command">./fetch_stats.sh</span>
-              </div>
-              <div className="terminal-output stats-output">
-                <div className="terminal-stat-item">
-                  <span className="stat-key">{lang === 'en' ? 'Projects Done' : 'Proyek Selesai'}</span>: <span className="stat-val">5+</span>
-                </div>
-                <div className="terminal-stat-item">
-                  <span className="stat-key">{lang === 'en' ? 'Clients' : 'Klien'}</span>: <span className="stat-val">2+</span>
-                </div>
-                <div className="terminal-stat-item">
-                  <span className="stat-key">{lang === 'en' ? 'Experience' : 'Pengalaman'}</span>: <span className="stat-val">2+ {lang === 'en' ? 'Years' : 'Tahun'}</span>
-                </div>
-                <div className="terminal-stat-item">
-                  <span className="stat-key">{lang === 'en' ? 'Location' : 'Lokasi'}</span>: <span className="stat-val">Indonesia</span>
-                </div>
-              </div>
-              
-              <div className="terminal-line last-prompt">
-                <span className="prompt">➜  ~</span> <span className="terminal-cursor-blink">_</span>
-              </div>
-            </div>
-          </div>
-        </div>
+      {/* Main Content Overlay */}
+      <div className="relative z-10 w-full max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-12 pb-3 sm:pb-5 pt-28 flex flex-col justify-end flex-1">
+        {/* Right-aligned Intro Bio (above Download CV) */}
+        <motion.div
+          initial={{ opacity: 0, x: 24 }}
+          animate={{ opacity: 1, x: 0 }}
+          transition={{ delay: 0.25, duration: 0.6 }}
+          className="self-end text-right max-w-[240px] sm:max-w-[270px] mb-10 sm:mb-16 md:mb-20 lg:mb-24"
+        >
+          <p className="text-xs sm:text-sm md:text-[15px] font-medium text-white/95 leading-snug tracking-tight drop-shadow">
+            {lang === 'en' ? (
+              <>
+                Hi, I&apos;m Damar —
+                <br />
+                UI/UX Designer &amp; Full-Stack
+                <br />
+                with over 2 years
+                <br />
+                experience
+              </>
+            ) : (
+              <>
+                Hi, Saya Damar —
+                <br />
+                UI/UX Designer &amp; Full-Stack
+                <br />
+                dengan 2+ tahun
+                <br />
+                pengalaman
+              </>
+            )}
+          </p>
+        </motion.div>
 
-        {/* Right Side: Heading & CTA */}
-        <div className="hero-text-side">
-          <div className="hero-badge">
-            <span className="badge-dot"></span>
-            <span>{lang === 'en' ? 'Available for freelance' : 'Tersedia untuk freelance'}</span>
-          </div>
-
-          <h1 className="hero-title">
-            <span className="greeting">{lang === 'en' ? "Hi, I'm" : 'Halo, saya'}</span>
-            <span className="hero-name-highlight">Damar Pratama</span>
-          </h1>
-
-          <p className="hero-tagline">{t.hero.tagline}</p>
-
-          <div className="hero-cta">
-            <a href="/cv.pdf" download className="btn btn-primary" id="download-cv-btn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              {t.hero.cta_primary}
-            </a>
-            <a
-              href="#contact"
-              className="btn btn-outline"
-              id="contact-hero-btn"
-              onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }); }}
+        {/* Bottom Row: Vertical ©2025 + Giant "Portofolio" + Bottom-Right Download CV */}
+        <div className="relative w-full flex items-end justify-between gap-4">
+          {/* Left + Center Giant Display Typography */}
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.75, ease: 'easeOut' }}
+            className="flex items-end gap-1.5 sm:gap-2.5 select-none w-full"
+          >
+            {/* Vertical Stacked ©2025 */}
+            <div
+              aria-label="©2025"
+              className="flex flex-col items-center justify-between font-display font-extrabold text-white text-sm sm:text-xl md:text-2xl lg:text-[26px] leading-[0.9] pb-1 sm:pb-2 shrink-0"
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                <polyline points="22,6 12,13 2,6"/>
+              <span>©</span>
+              <span>2</span>
+              <span>0</span>
+              <span>2</span>
+              <span>5</span>
+            </div>
+
+            {/* Oversized Translucent-Blend "Portofolio" */}
+            <h1 className="font-display font-black text-[14.5vw] sm:text-[13.5vw] lg:text-[12.5vw] xl:text-[180px] leading-[0.8] tracking-[-0.045em] text-white/90 mix-blend-difference">
+              Portofolio
+            </h1>
+          </motion.div>
+
+          {/* Bottom-Right Download CV Pill */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4, duration: 0.5 }}
+            className="hidden sm:block shrink-0 pb-2 md:pb-4 z-20"
+          >
+            <a
+              href={`${import.meta.env.BASE_URL}cv_text.txt`}
+              download="Damar_Pratama_CV.txt"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#161616]/90 hover:bg-[#242424] text-white text-xs font-medium border border-white/15 shadow-xl backdrop-blur-md transition-all whitespace-nowrap"
+            >
+              <svg className="w-3.5 h-3.5 text-white/85" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v12m0 0-4-4m4 4 4-4M4 20h16" />
               </svg>
-              {t.hero.cta_secondary}
+              <span>Download CV</span>
             </a>
-          </div>
+          </motion.div>
+        </div>
+
+        {/* Mobile Download CV Button */}
+        <div className="sm:hidden mt-4 flex justify-end">
+          <a
+            href={`${import.meta.env.BASE_URL}cv_text.txt`}
+            download="Damar_Pratama_CV.txt"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#161616]/90 hover:bg-[#242424] text-white text-xs font-medium border border-white/15 shadow-xl"
+          >
+            <svg className="w-3.5 h-3.5 text-white/85" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v12m0 0-4-4m4 4 4-4M4 20h16" />
+            </svg>
+            <span>Download CV</span>
+          </a>
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <button className="scroll-indicator" onClick={handleScroll} aria-label="Scroll down">
-        <span className="scroll-text">{t.hero.scrollHint}</span>
-        <div className="scroll-mouse">
-          <div className="scroll-dot"></div>
-        </div>
-      </button>
     </section>
   );
 };

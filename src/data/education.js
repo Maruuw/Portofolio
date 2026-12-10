@@ -2,81 +2,86 @@ export const educations = [
   {
     id: 1,
     type: 'degree',
-    institution: 'Universitas [Nama Kampus]',
+    institution: 'Universitas Mercu Buana',
     logo: '🎓',
     degree: {
       en: "Bachelor's Degree — Informatics Engineering",
       id: 'Sarjana — Teknik Informatika',
     },
+    faculty: {
+      en: 'Faculty of Computer Science',
+      id: 'Fakultas Ilmu Komputer',
+    },
     period: {
-      start: '2018',
-      end: '2022',
+      start: 'Sep 2022',
+      end: 'Feb 2026',
     },
     description: {
-      en: 'Focused on software engineering, HCI (Human-Computer Interaction), and web development. Active in campus UX community.',
-      id: 'Berfokus pada rekayasa perangkat lunak, HCI (Human-Computer Interaction), dan pengembangan web. Aktif di komunitas UX kampus.',
+      en: 'Specialized in UI/UX design, software engineering, and web development. Graduated with a high GPA of 3.77 / 4.00.',
+      id: 'Berfokus pada desain UI/UX, rekayasa perangkat lunak, dan pengembangan web. Lulus dengan IPK 3.77 / 4.00.',
     },
-    gpa: '3.72 / 4.00',
-    color: '#6C63FF',
+    gpa: '3.77 / 4.00',
+    color: '#2563EB',
   },
   {
     id: 2,
-    type: 'certification',
-    institution: 'Google / Coursera',
-    logo: '🏅',
+    type: 'vocational',
+    institution: 'SMK PGRI 1 Tangerang',
+    logo: '🏫',
     degree: {
-      en: 'Google UX Design Professional Certificate',
-      id: 'Google UX Design Professional Certificate',
+      en: 'Vocational Diploma — Multimedia Department',
+      id: 'Sekolah Menengah Kejuruan — Jurusan Multimedia',
+    },
+    faculty: {
+      en: 'Graphic & Video Production',
+      id: 'Produksi Grafis & Video',
     },
     period: {
-      start: '2022',
-      end: '2022',
+      start: 'Jul 2019',
+      end: 'Jun 2022',
     },
     description: {
-      en: 'Completed 7-course series covering the full UX design process: research, wireframing, prototyping, and testing.',
-      id: 'Menyelesaikan seri 7 kursus yang mencakup proses desain UX lengkap: riset, wireframing, prototyping, dan pengujian.',
+      en: 'Mastered core graphic design software (Photoshop, Illustrator) and video editing tools (Premiere Pro, After Effects).',
+      id: 'Menguasai perangkat lunak desain grafis utama (Photoshop, Illustrator) dan penyuntingan video (Premiere Pro, After Effects).',
     },
     gpa: null,
-    color: '#06B6D4',
+    color: '#059669',
+  },
+];
+
+export const honorsAndAwards = [
+  {
+    id: 'award-1',
+    title: {
+      en: 'Juara 2 Application Competition',
+      id: 'Juara 2 Kompetisi Aplikasi',
+    },
+    event: {
+      en: 'Student Works Exhibition 2024',
+      id: 'Pameran Karya Mahasiswa 2024',
+    },
+    period: 'Mar 2024 – Jul 2024',
+    description: {
+      en: 'Won 2nd place for CurhatKuy mental health web application UI/UX design & frontend development.',
+      id: 'Meraih Juara 2 untuk desain UI/UX & pengembangan frontend aplikasi web kesehatan mental CurhatKuy.',
+    },
+    icon: '🏆',
   },
   {
-    id: 3,
-    type: 'certification',
-    institution: 'Meta / Coursera',
-    logo: '📱',
-    degree: {
-      en: 'Meta Front-End Developer Professional Certificate',
-      id: 'Meta Front-End Developer Professional Certificate',
+    id: 'award-2',
+    title: {
+      en: 'Juara 2 Announcer Competition',
+      id: 'Juara 2 Kompetisi Announcer',
     },
-    period: {
-      start: '2023',
-      end: '2023',
+    event: {
+      en: 'Community Days Sound Radio 2024',
+      id: 'Community Days Sound Radio 2024',
     },
+    period: 'Feb 2024',
     description: {
-      en: 'Comprehensive 9-course program covering HTML, CSS, JavaScript, React, and version control.',
-      id: 'Program 9 kursus komprehensif yang mencakup HTML, CSS, JavaScript, React, dan version control.',
+      en: 'Awarded 2nd place in radio announcing and broadcasting equipment management.',
+      id: 'Meraih Juara 2 dalam penyiaran radio dan pengelolaan peralatan siaran.',
     },
-    gpa: null,
-    color: '#F59E0B',
-  },
-  {
-    id: 4,
-    type: 'certification',
-    institution: 'Figma',
-    logo: '🎨',
-    degree: {
-      en: 'Figma Advanced Design Certification',
-      id: 'Figma Advanced Design Certification',
-    },
-    period: {
-      start: '2023',
-      end: '2023',
-    },
-    description: {
-      en: 'Advanced Figma techniques including auto layout, variables, component properties, and design system management.',
-      id: 'Teknik Figma lanjutan termasuk auto layout, variabel, properti komponen, dan manajemen sistem desain.',
-    },
-    gpa: null,
-    color: '#EF4444',
+    icon: '🎙️',
   },
 ];
