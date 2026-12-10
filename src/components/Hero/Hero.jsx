@@ -89,8 +89,8 @@ const Hero = () => {
             className="hidden sm:block shrink-0 pb-2 md:pb-4 z-20"
           >
             <a
-              href={`${import.meta.env.BASE_URL}cv_text.txt`}
-              download="Damar_Pratama_CV.txt"
+              href={`${import.meta.env.BASE_URL}CV_Damar_Pratama_Ristadias_Hariyanto.pdf`}
+              download="CV_Damar_Pratama_Ristadias_Hariyanto.pdf"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#161616]/90 hover:bg-[#242424] text-white text-xs font-medium border border-white/15 shadow-xl backdrop-blur-md transition-all whitespace-nowrap"
             >
               <svg className="w-3.5 h-3.5 text-white/85" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
@@ -104,8 +104,8 @@ const Hero = () => {
         {/* Mobile Download CV Button */}
         <div className="sm:hidden mt-4 flex justify-end">
           <a
-            href={`${import.meta.env.BASE_URL}cv_text.txt`}
-            download="Damar_Pratama_CV.txt"
+            href={`${import.meta.env.BASE_URL}CV_Damar_Pratama_Ristadias_Hariyanto.pdf`}
+            download="CV_Damar_Pratama_Ristadias_Hariyanto.pdf"
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#161616]/90 hover:bg-[#242424] text-white text-xs font-medium border border-white/15 shadow-xl"
           >
             <svg className="w-3.5 h-3.5 text-white/85" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">

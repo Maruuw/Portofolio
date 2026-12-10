@@ -421,8 +421,8 @@ const CaseStudyView = ({ project, onClose, onSelectProject }) => {
               +
             </span>
             <a
-              href={`${import.meta.env.BASE_URL}cv_text.txt`}
-              download="Damar_Pratama_CV.txt"
+              href={`${import.meta.env.BASE_URL}CV_Damar_Pratama_Ristadias_Hariyanto.pdf`}
+              download="CV_Damar_Pratama_Ristadias_Hariyanto.pdf"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#141414] hover:bg-neutral-800 text-white text-xs font-medium shadow-md transition-colors"
             >
               <svg className="w-3.5 h-3.5 text-white/85" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
