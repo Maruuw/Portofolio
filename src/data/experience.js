@@ -68,12 +68,12 @@ export const experiences = [
     company: 'Radio Mercu Buana',
     logo: '🎙️',
     role: {
-      en: 'Head of Media Content & IT Staff',
-      id: 'Kepala Konten Media & Staf IT',
+      en: 'Web Developer',
+      id: 'Web Developer',
     },
     period: {
       start: 'Sep 2022',
-      end: 'Present',
+      end: 'Sep 2025',
     },
     location: 'Mercu Buana University',
     type: {
@@ -82,17 +82,17 @@ export const experiences = [
     },
     description: {
       en: [
-        'Maintained, managed, and developed technology for landmark radio including CMS websites, streaming servers, and domain/hosting configurations.',
-        'Responsible for broadcasting equipment operations (audio mixers, radio bosses) and stream schedule management.',
-        'Managed Media Content division performance and coordinated team staff for content production.'
+        'Developed and maintained the official Radio Mercu Buana web portal and custom CMS, delivering responsive layouts for live broadcast schedules, editorial updates, and listener engagement.',
+        'Integrated online audio streaming players and managed end-to-end web infrastructure—including domain configuration, SSL security, hosting optimization, and uptime troubleshooting.',
+        'Analyzed web traffic and streaming insights to improve page performance, mobile usability, and audience retention across campus broadcast campaigns.'
       ],
       id: [
-        'Memelihara, mengelola, dan mengembangkan teknologi seperti Situs Web CMS, server streaming, dan konfigurasi domain/hosting.',
-        'Bertanggung jawab atas operasional peralatan penyiaran (mixer audio, radioboss) dan pengelolaan jadwal siaran.',
-        'Mengelola kinerja divisi Konten Media dan mengoordinasikan staf tim untuk produksi konten.'
+        'Mengembangkan dan memelihara portal web resmi Radio Mercu Buana beserta CMS kustom dengan tata letak responsif untuk jadwal siaran langsung, pembaruan editorial, dan interaksi pendengar.',
+        'Mengintegrasikan pemutar audio streaming online serta mengelola infrastruktur web end-to-end—mulai dari konfigurasi domain, keamanan SSL, optimasi hosting, hingga penanganan gangguan server.',
+        'Menganalisis trafik web dan data streaming untuk meningkatkan performa halaman, usabilitas mobile, dan retensi pendengar pada berbagai program siaran.'
       ],
     },
-    skills: ['CMS Websites', 'Streaming Server', 'Domain & Hosting', 'Audio Mixers', 'Team Leadership'],
+    skills: ['Web Development', 'HTML5 & CSS3', 'JavaScript', 'CMS & Hosting', 'Streaming Integration', 'Web Performance'],
     color: '#D97706',
   },
   {
@@ -100,8 +100,8 @@ export const experiences = [
     company: 'PT Educa Sisfomedia Indonesia (GameLab)',
     logo: '🎮',
     role: {
-      en: 'Graphic Designer Internship',
-      id: 'Magang Graphic Designer',
+      en: 'UI/UX Designer',
+      id: 'UI/UX Designer',
     },
     period: {
       start: 'Aug 2021',
@@ -114,17 +114,17 @@ export const experiences = [
     },
     description: {
       en: [
-        'Operated editing software including Adobe Photoshop, Premiere Pro, After Effects, Illustrator, CorelDraw, and CapCut to produce creative media assets.',
-        'Designed custom Instagram Feed layouts and promotional media using Photoshop and Illustrator.',
-        'Archived and organized Project Short Movie documents and assets with Premiere Pro software.'
+        'Designed intuitive user interfaces and responsive web layouts for interactive digital learning products, translating educational goals into clean wireframes and high-fidelity mockups.',
+        'Crafted structured user flows, reusable UI components, and visual hierarchy guidelines to improve navigation clarity and learner engagement across web and campaign touchpoints.',
+        'Collaborated with design mentors and creative teams through iterative design reviews, usability feedback, and interactive prototyping to deliver polished digital experiences.'
       ],
       id: [
-        'Mengoperasikan perangkat lunak pengeditan termasuk Adobe Photoshop, Premiere Pro, After Effects, Illustrator, CorelDraw, dan CapCut untuk memproduksi aset media kreatif.',
-        'Mendesain tata letak Instagram Feed kustom dan media promosi menggunakan Photoshop dan Illustrator.',
-        'Mengarsipkan dan mengatur dokumen serta aset Proyek Short Movie dengan perangkat lunak Premiere Pro.'
+        'Merancang antarmuka pengguna yang intuitif dan tata letak web responsif untuk produk pembelajaran digital interaktif, menerjemahkan kebutuhan edukasi menjadi wireframe dan mockup high-fidelity.',
+        'Menyusun alur pengguna terstruktur, komponen UI yang dapat digunakan ulang, serta panduan hierarki visual untuk meningkatkan kejelasan navigasi dan keterlibatan pengguna.',
+        'Berkolaborasi dengan mentor desain dan tim kreatif melalui ulasan desain iteratif, masukan usabilitas, dan prototipe interaktif untuk menghasilkan pengalaman digital yang matang.'
       ],
     },
-    skills: ['Photoshop', 'Illustrator', 'Premiere Pro', 'After Effects', 'Graphic Design', 'CorelDraw'],
+    skills: ['UI/UX Design', 'Figma', 'Wireframing', 'Prototyping', 'User Flows', 'Visual Hierarchy'],
     color: '#7C3AED',
   },
 ];

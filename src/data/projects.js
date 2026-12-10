@@ -245,8 +245,8 @@ export const projects = [
     category: 'frontend',
     tags: ['CMS Websites', 'Streaming Server', 'Domain Configuration', 'Hosting'],
     company: 'Radio Mercu Buana',
-    period: 'Sep 2022 – Present',
-    role: 'Head of Media Content & IT Staff',
+    period: 'Sep 2022 – Sep 2025',
+    role: 'Web Developer',
     description: {
       en: 'Maintaining and developing the digital presence for Landmark Radio Mercu Buana, including CMS website management, streaming server setup, and domain/hosting configuration.',
       id: 'Memelihara dan mengembangkan kehadiran digital untuk Landmark Radio Mercu Buana, termasuk pengelolaan situs web CMS, server streaming, dan konfigurasi domain/hosting.',
