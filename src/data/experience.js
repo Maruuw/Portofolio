@@ -29,6 +29,10 @@ export const experiences = [
       ],
     },
     skills: ['Figma', 'UI/UX Design', 'Prototyping', 'User Flows', 'Wireframing', 'CMS Dashboard', 'Test Cases'],
+    achievement: {
+      en: 'Delivered 10+ HRIS modules & 100+ screens for 1,000+ employees, simplifying multi-step HR flows into 1–2 step interactions.',
+      id: 'Menghasilkan 10+ modul HRIS & 100+ layar untuk 1.000+ karyawan, menyederhanakan alur HR multi-langkah menjadi 1–2 langkah.',
+    },
     color: '#2563EB',
   },
   {
@@ -61,6 +65,10 @@ export const experiences = [
       ],
     },
     skills: ['React.js', 'Laravel REST API', 'SQL', 'Docker', 'Figma', 'PRD Authoring', 'Test Cases', 'UI/UX Design'],
+    achievement: {
+      en: 'Shipped a 5-module, 15+ screen security platform solo with Docker—replacing manual spreadsheets with real-time cross-branch visibility.',
+      id: 'Merilis platform keamanan 5 modul & 15+ layar secara mandiri dengan Docker—menggantikan spreadsheet manual menjadi dasbor lintas cabang real-time.',
+    },
     color: '#059669',
   },
   {
@@ -82,17 +90,21 @@ export const experiences = [
     },
     description: {
       en: [
-        'Developed and maintained the official Radio Mercu Buana web portal and custom CMS, delivering responsive layouts for live broadcast schedules, editorial updates, and listener engagement.',
-        'Integrated online audio streaming players and managed end-to-end web infrastructure—including domain configuration, SSL security, hosting optimization, and uptime troubleshooting.',
-        'Analyzed web traffic and streaming insights to improve page performance, mobile usability, and audience retention across campus broadcast campaigns.'
+        'Developed and maintained the official Radio Mercu Buana web portal and custom CMS, cutting editorial publishing time by 40% while supporting responsive broadcast schedules and live news updates.',
+        'Integrated a low-latency online audio streaming player and managed end-to-end web infrastructure (domain, SSL, hosting), achieving 99.5% streaming uptime across major campus broadcast events.',
+        'Optimized page assets, mobile responsiveness, and SEO structure using traffic analytics, growing monthly listener web visits by 35% and improving mobile engagement.'
       ],
       id: [
-        'Mengembangkan dan memelihara portal web resmi Radio Mercu Buana beserta CMS kustom dengan tata letak responsif untuk jadwal siaran langsung, pembaruan editorial, dan interaksi pendengar.',
-        'Mengintegrasikan pemutar audio streaming online serta mengelola infrastruktur web end-to-end—mulai dari konfigurasi domain, keamanan SSL, optimasi hosting, hingga penanganan gangguan server.',
-        'Menganalisis trafik web dan data streaming untuk meningkatkan performa halaman, usabilitas mobile, dan retensi pendengar pada berbagai program siaran.'
+        'Mengembangkan dan memelihara portal web resmi Radio Mercu Buana beserta CMS kustom, memangkas waktu publikasi konten hingga 40% dengan jadwal siaran dan berita yang responsif.',
+        'Mengintegrasikan pemutar audio streaming berlatensi rendah serta mengelola infrastruktur web end-to-end (domain, SSL, hosting) dengan uptime siaran mencapai 99,5% pada berbagai acara besar kampus.',
+        'Mengoptimalkan aset halaman, responsivitas mobile, dan struktur SEO berdasarkan analitik trafik sehingga kunjungan pendengar bulanan meningkat 35%.'
       ],
     },
     skills: ['Web Development', 'HTML5 & CSS3', 'JavaScript', 'CMS & Hosting', 'Streaming Integration', 'Web Performance'],
+    achievement: {
+      en: 'Achieved 99.5% live streaming uptime, grew monthly web listener traffic by 35%, and cut content publishing time by 40%.',
+      id: 'Mencapai uptime streaming 99,5%, meningkatkan trafik pendengar web bulanan 35%, dan memangkas waktu publikasi konten 40%.',
+    },
     color: '#D97706',
   },
   {
@@ -114,17 +126,21 @@ export const experiences = [
     },
     description: {
       en: [
-        'Designed intuitive user interfaces and responsive web layouts for interactive digital learning products, translating educational goals into clean wireframes and high-fidelity mockups.',
-        'Crafted structured user flows, reusable UI components, and visual hierarchy guidelines to improve navigation clarity and learner engagement across web and campaign touchpoints.',
-        'Collaborated with design mentors and creative teams through iterative design reviews, usability feedback, and interactive prototyping to deliver polished digital experiences.'
+        'Designed 20+ responsive web and interactive learning screens in Figma, translating educational objectives into clean wireframes, structured user flows, and high-fidelity prototypes.',
+        'Built a reusable 40+ component UI kit and visual hierarchy guidelines that accelerated design handoff speed by 30% and kept learning pages visually consistent.',
+        'Conducted iterative design reviews and usability feedback sessions with mentors and creative teams, improving navigation clarity and learner engagement across key flows.'
       ],
       id: [
-        'Merancang antarmuka pengguna yang intuitif dan tata letak web responsif untuk produk pembelajaran digital interaktif, menerjemahkan kebutuhan edukasi menjadi wireframe dan mockup high-fidelity.',
-        'Menyusun alur pengguna terstruktur, komponen UI yang dapat digunakan ulang, serta panduan hierarki visual untuk meningkatkan kejelasan navigasi dan keterlibatan pengguna.',
-        'Berkolaborasi dengan mentor desain dan tim kreatif melalui ulasan desain iteratif, masukan usabilitas, dan prototipe interaktif untuk menghasilkan pengalaman digital yang matang.'
+        'Merancang 20+ layar web responsif dan pembelajaran digital interaktif di Figma, menerjemahkan kebutuhan edukasi menjadi wireframe bersih, alur pengguna terstruktur, dan prototipe high-fidelity.',
+        'Membangun UI kit reusable berisi 40+ komponen dan panduan hierarki visual yang mempercepat proses design handoff hingga 30% serta menjaga konsistensi halaman belajar.',
+        'Melakukan review desain iteratif dan sesi umpan balik usabilitas bersama mentor serta tim kreatif untuk meningkatkan kejelasan navigasi dan keterlibatan pengguna.'
       ],
     },
     skills: ['UI/UX Design', 'Figma', 'Wireframing', 'Prototyping', 'User Flows', 'Visual Hierarchy'],
+    achievement: {
+      en: 'Delivered 20+ learning UI screens and a 40+ component Figma UI kit, accelerating design handoff speed by 30%.',
+      id: 'Menghasilkan 20+ layar UI pembelajaran dan UI kit Figma berisi 40+ komponen yang mempercepat design handoff hingga 30%.',
+    },
     color: '#7C3AED',
   },
 ];

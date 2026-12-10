@@ -70,6 +70,16 @@ const Experience = () => {
                   ))}
                 </ul>
 
+                {/* Key Achievement Highlight */}
+                {exp.achievement && (
+                  <div className="rounded-xl bg-[#FFF0EE]/80 border border-[#FF4422]/20 px-4 py-3 flex items-start gap-2.5 text-xs sm:text-[13px] text-neutral-800">
+                    <span className="px-2 py-0.5 rounded-md bg-[#FF4422] text-white font-mono text-[10px] font-bold uppercase tracking-wider shrink-0 mt-0.5">
+                      {lang === 'en' ? 'Impact' : 'Capaian'}
+                    </span>
+                    <span className="font-medium leading-relaxed">{exp.achievement[lang]}</span>
+                  </div>
+                )}
+
                 {/* Skill Badges */}
                 <div className="pt-2 flex flex-wrap gap-1.5 border-t border-slate-200/60">
                   {exp.skills.map((skill, j) => (
